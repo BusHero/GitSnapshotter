@@ -11,7 +11,7 @@
     <PackageVersion Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" />
     <!-- Source-only polyfills for newer C# and BCL features on .NET Framework. -->
     <PackageVersion Include="Polyfill" Version="11.4.5" />
-    <PackageVersion Include="System.Text.Json" Version="11.0.0" />
+    <PackageVersion Include="System.Text.Json" Version="11.0.1" />
   </ItemGroup>
 
   <ItemGroup Label="Tool">
